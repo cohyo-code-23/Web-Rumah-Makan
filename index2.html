@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rumah makan lamongan</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    </head>
+<body>
+
+    <header>
+        <nav class="container">
+            <h1 class="logo">Rumah makan lamongan</h1>
+            <ul class="nav-links">
+                <li><a href="#beranda">Beranda</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#keranjang">Keranjang <span class="badge" id="keranjang-badge">0</span></a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+            <button class="order-btn">Pesan Sekarang</button>
+        </nav>
+    </header>
+
+    <section id="beranda" class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h2>Makanan Lezat, Antar Cepat</h2>
+                <p>Nikmati hidangan terbaik dari dapur kami, langsung ke rumah Anda dengan layanan antar cepat dan aman.</p>
+                <button class="cta-btn">Lihat Menu</button>
+            </div>
+            <div class="hero-img">
+                <img src="https://images.unsplash.com/photo-1567306301408-9b74779a11af?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="Makanan Lezat">
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="menu-section">
+        <div class="container">
+            <h2 class="section-title">Menu Makanan</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="Nasi Goreng Spesial">
+                    <h3>Nasi Goreng Spesial</h3>
+                    <p>Nasi goreng dengan telur mata sapi, udang, dan bumbu rahasia.</p>
+                    <p class="harga">Rp 25.000</p>
+                    <button class="add-to-cart" data-nama="Nasi Goreng Spesial" data-harga="25000">Tambah ke Keranjang</button>
+                </div>
+                <div class="menu-item">
+                    <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="Ayam Bakar Madu">
+                    <h3>Ayam Bakar Madu</h3>
+                    <p>Ayam bakar bumbu madu dengan nasi dan lalapan segar.</p>
+                    <p class="harga">Rp 35.000</p>
+                    <button class="add-to-cart" data-nama="Ayam Bakar Madu" data-harga="35000">Tambah ke Keranjang</button>
+                </div>
+                <div class="menu-item">
+                    <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="Sate Ayam">
+                    <h3>Sate Ayam</h3>
+                    <p>10 tusuk sate ayam dengan bumbu kacang dan lontong.</p>
+                    <p class="harga">Rp 20.000</p>
+                    <button class="add-to-cart" data-nama="Sate Ayam" data-harga="20000">Tambah ke Keranjang</button>
+                </div>
+                <div class="menu-item">
+                    <img src="https://images.unsplash.com/photo-1585088762211-7a4519a8314c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="Es Teh Manis">
+                    <h3>Es Teh Manis</h3>
+                    <p>Teh manis segar dengan es batu.</p>
+                    <p class="harga">Rp 5.000</p>
+                    <button class="add-to-cart" data-nama="Es Teh Manis" data-harga="5000">Tambah ke Keranjang</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="keranjang" class="keranjang-section">
+        <div class="container">
+            <h2 class="section-title">Keranjang Belanja</h2>
+            <div id="keranjang-isian">
+                <p>Keranjang Anda masih kosong. Tambahkan makanan terlebih dahulu!</p>
+            </div>
+            <div id="keranjang-total" style="display: none;">
+                <p>Total: <span id="total-harga">Rp 0</span></p>
+                <button class="checkout-btn" id="pesan-whatsapp-btn">Pesan via WhatsApp</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="kontak" class="kontak-section">
+        <div class="container">
+            <h2 class="section-title">Hubungi Kami</h2>
+            <div class="kontak-grid">
+                <div class="kontak-info">
+                    <p><i class="fas fa-map-marker-alt"></i> Jl. Makan Lezat No. 123, Medan</p>
+                    <p><i class="fas fa-phone"></i> 089525233421</p>
+                    <p><i class="fas fa-envelope"></i> info@lezatsegar.com</p>
+                    <p><i class="fas fa-clock"></i> Buka: 08.00 - 22.00 WIB</p>
+                </div>
+                <form class="kontak-form">
+                    <input type="text" placeholder="Nama Anda" required>
+                    <input type="email" placeholder="Email Anda" required>
+                    <textarea placeholder="Pesan Anda" required></textarea>
+                    <button type="submit">Kirim Pesan</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 LezatSegar. Semua hak dilindungi.</p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        let keranjang = [];
+        const keranjangIsian = document.getElementById('keranjang-isian');
+        const keranjangBadge = document.getElementById('keranjang-badge');
+        const keranjangTotal = document.getElementById('keranjang-total');
+        const totalHarga = document.getElementById('total-harga');
+        const pesanWhatsappBtn = document.getElementById('pesan-whatsapp-btn');
+        // GANTI dengan nomor WhatsApp tujuan Anda (format: 62 tanpa + atau 0 di depan)
+        const noWaTujuan = '6289525233421'; 
+
+        document.querySelectorAll('.add-to-cart').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const nama = btn.dataset.nama;
+                const harga = parseInt(btn.dataset.harga);
+                keranjang.push({ nama, harga });
+                updateKeranjang();
+                console.log(`${nama} ditambahkan ke keranjang!`);
+            });
+        });
+
+        function updateKeranjang() {
+            keranjangBadge.textContent = keranjang.length;
+            
+            if (keranjang.length === 0) {
+                keranjangIsian.innerHTML = '<p>Keranjang Anda masih kosong. Tambahkan makanan terlebih dahulu!</p>';
+                keranjangTotal.style.display = 'none';
+            } else {
+                keranjangIsian.innerHTML = keranjang.map((item, index) => 
+                    `<p>${index + 1}. ${item.nama} - Rp ${item.harga.toLocaleString('id-ID')}</p>`
+                ).join('');
+                
+                const total = keranjang.reduce((sum, item) => sum + item.harga, 0);
+                totalHarga.textContent = `Rp ${total.toLocaleString('id-ID')}`;
+                keranjangTotal.style.display = 'block';
+            }
+        }
+
+        // FUNGSI BARU UNTUK WHATSAPP
+        pesanWhatsappBtn?.addEventListener('click', () => {
+            if (keranjang.length === 0) {
+                alert('Keranjang belanja Anda kosong!');
+                return;
+            }
+
+            const total = keranjang.reduce((sum, item) => sum + item.harga, 0);
+            
+            
+            const daftarPesanan = keranjang.map((item, index) => 
+                `${index + 1}. ${item.nama} (Rp ${item.harga.toLocaleString('id-ID')})`
+            ).join('\n'); 
+
+        
+            const pesan = `Halo, saya ingin memesan makanan dari Rumah Makan Lamongan.\n\n*Detail Pesanan:*\n${daftarPesanan}\n\n*Total Belanja:* Rp ${total.toLocaleString('id-ID')}\n\nMohon konfirmasi pesanan saya. Terima kasih.`;
+            
+        
+            const pesanTerencode = encodeURIComponent(pesan);
+
+        
+            const whatsappURL = `https://wa.me/${noWaTujuan}?text=${pesanTerencode}`;
+            
+        
+            window.open(whatsappURL, '_blank');
+
+            
+           
+            
+        });
+    </script>
+</body>
+</html>
